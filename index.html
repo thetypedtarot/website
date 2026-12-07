@@ -502,8 +502,13 @@ footer .fine a { color: var(--tx-soft); }
    the site reads from this object.
    ════════════════════════════════════════════════════════════ */
 const BOOKING = {
-  develop:  "https://calendar.app.google/JkSWgwMmgC2Skq9u9",
-  discover: "https://calendar.app.google/R7uVgtxThWyMv4ty8"
+  /* Develop: these are Stripe payment links. After paying, Stripe sends
+     the client to the Develop booking page to pick her time. Never link
+     the Develop booking page directly: it does not charge. */
+  develop:       "https://buy.stripe.com/cNi6oH3DE8io3Y3el5fYY05", /* single session, $60 */
+  developBundle: "https://buy.stripe.com/eVqcN52zA1U09in0uffYY06", /* 3-session bundle, $150 */
+  /* Discover: the Google Calendar booking page takes the $45 payment itself. */
+  discover:      "https://calendar.app.google/R7uVgtxThWyMv4ty8"
 };
 
 /* ════════════════════════════════════════════════════════════
@@ -514,11 +519,10 @@ const BOOKING = {
 const QUIZ_URL  = "https://quiz.thetypedtarot.com";
 const SKOOL_URL = "https://www.skool.com/the-typedtarot-2608/about";
 
-/* LISA: confirm or edit the session logistics shown on the Sessions
-   page. The lengths and location below are placeholders. */
+/* LISA: the session logistics shown on the Sessions page. */
 const SESSION_META = {
-  discover: ["60 minutes", "Live on Zoom"],
-  develop:  ["75 minutes", "Live on Zoom", "Written follow-up included"]
+  discover: ["$45", "45 to 60 minutes", "Live on Google Meet", "Written summary included"],
+  develop:  ["$60 a session", "$150 for 3 sessions", "60 minutes", "Live on Google Meet", "Written summary included"]
 };
 const meta = (which) => SESSION_META[which].map(m => `<span class="chip">${m}</span>`).join("");
 
@@ -631,12 +635,14 @@ const PageHome = () => `
         <p>You're smart. You're self-aware. You're also exhausted: still waking at 3am with a hum you can't name, still running every choice through everyone else's logic first. You've read the books, done the therapy, taken the tests. You're not looking for more advice. You're looking for someone to help you hear what you already know.</p>
         <p>Inside this session, Tarot and the Enneagram work together to give you a language for the pattern beneath the pattern. You leave with more than clarity. You leave with evidence your inner knowing is real.</p>
         <ul class="checks">
-          <li>Name the exact pattern behind the decision you keep circling back to</li>
-          <li>Understand why you keep talking yourself out of the one voice that's actually right, yours</li>
-          <li>Walk away with language for the 3am spiral so it stops running you in silence</li>
+          <li>See your core fear and core desire in real moments from your own life</li>
+          <li>Learn the first sign you're sliding into stress, and what it looks like when you're growing</li>
+          <li>Work one place you feel stuck through your Enneagram type and a Tarot reading against your pattern</li>
         </ul>
+        <p style="margin-top:22px;">One session for $60, or three sessions about two weeks apart for $150. After you pay, you pick your time on the next page.</p>
         <div class="btn-row">
-          ${bookBtn("develop", "Book this session")}
+          ${bookBtn("develop", "Book one session, $60")}
+          ${bookBtn("developBundle", "Book 3 sessions, $150")}
           <a class="btn btn-ghost" href="#/sessions">See both sessions</a>
         </div>
       </div>
@@ -808,12 +814,14 @@ const PageSessions = () => `
         <p>You know your type. This is where it goes to work. Tarot and the Enneagram together give you a language for the pattern beneath the pattern: the relationship that keeps replaying, the decision you can't make, the voice you keep talking yourself out of. You leave with evidence your inner knowing is real.</p>
         <div class="meta-row">${meta("develop")}</div>
         <ul class="checks">
-          <li>Name the exact pattern behind the decision you keep circling back to</li>
-          <li>Understand why you keep talking yourself out of the one voice that's actually right, yours</li>
-          <li>Walk away with language for the 3am spiral so it stops running you in silence</li>
+          <li>See your core fear and core desire in real moments from your own life</li>
+          <li>Learn the first sign you're sliding into stress, and what it looks like when you're growing</li>
+          <li>Work one place you feel stuck through your Enneagram type and a Tarot reading against your pattern</li>
         </ul>
+        <p style="margin-top:22px;">One session for $60, or three sessions about two weeks apart for $150. After you pay, you pick your time on the next page.</p>
         <div class="btn-row">
-          ${bookBtn("develop", "Book Develop")}
+          ${bookBtn("develop", "Book one session, $60")}
+          ${bookBtn("developBundle", "Book 3 sessions, $150")}
         </div>
       </div>
     </div>
