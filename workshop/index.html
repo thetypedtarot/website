@@ -96,7 +96,7 @@ footer a{color:var(--tx-soft)}
 
       <!-- Sign-up box 1 (top). Feeds MailerLite form "Workshop Jan 23 - Find Your Enneagram Type", group "Workshop Jan 23". -->
       <div class="signup" id="save-my-seat">
-        <form class="ml-signup" action="https://assets.mailerlite.com/jsonp/2614267/forms/206148517208524712/subscribe" method="post" target="ml-frame">
+        <form class="ml-signup" action="https://assets.mailerlite.com/jsonp/2614267/forms/206148517208524712/subscribe" method="post">
           <label for="email-top">Your email</label>
           <div class="row">
             <input id="email-top" type="email" name="fields[email]" placeholder="Your email" autocomplete="email" required>
@@ -138,7 +138,7 @@ footer a{color:var(--tx-soft)}
       <!-- Sign-up box 2 (bottom). Same MailerLite form and group as the top box. -->
       <div class="signup">
         <h2>Save your free seat</h2>
-        <form class="ml-signup" action="https://assets.mailerlite.com/jsonp/2614267/forms/206148517208524712/subscribe" method="post" target="ml-frame">
+        <form class="ml-signup" action="https://assets.mailerlite.com/jsonp/2614267/forms/206148517208524712/subscribe" method="post">
           <label for="email-bottom">Your email</label>
           <div class="row">
             <input id="email-bottom" type="email" name="fields[email]" placeholder="Your email" autocomplete="email" required>
@@ -154,16 +154,25 @@ footer a{color:var(--tx-soft)}
   </div>
 </main>
 
-<!-- Both forms post here, so nobody leaves the page. -->
-<iframe name="ml-frame" title="Sign-up" style="display:none"></iframe>
 <script>
+// Each box sends the email to MailerLite and only says "saved" when MailerLite confirms it.
+// If MailerLite refuses (for example its reCAPTCHA check), the box links to the MailerLite sign-up page so the seat still gets saved.
+var ML_SHARE = 'https://preview.mailerlite.io/forms/2614267/206148517208524712/share';
 document.querySelectorAll('.ml-signup').forEach(function (form) {
-  form.addEventListener('submit', function () {
-    var box = form.parentNode;
-    form.querySelector('.btn').disabled = true;
-    document.querySelector('iframe[name="ml-frame"]').addEventListener('load', function () {
-      box.classList.add('is-done');
-    }, { once: true });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var box = form.parentNode, btn = form.querySelector('.btn'), done = box.querySelector('.done');
+    btn.disabled = true;
+    fetch(form.action, { method: 'POST', body: new FormData(form) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d && d.success) { box.classList.add('is-done'); return; }
+        throw new Error('not saved');
+      })
+      .catch(function () {
+        done.innerHTML = 'One more step: <a href="' + ML_SHARE + '">finish saving your seat here</a>.';
+        box.classList.add('is-done');
+      });
   });
 });
 </script>
