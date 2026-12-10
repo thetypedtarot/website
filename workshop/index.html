@@ -4,176 +4,154 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
-<title>Find Your Enneagram Type: Live Workshop | TheTypedTarot</title>
-<meta name="description" content="A live workshop on Saturday, January 23, 2027. Land on your working Enneagram type with Lisa and know the reason behind what you do.">
+<title>Find Your Enneagram Type: Free Live Workshop | TheTypedTarot</title>
+<meta name="description" content="A free live workshop on Saturday, January 23, 2027 at 10:00 am Central. Leave with your working Enneagram type, the core fear and core desire behind it, and one clear next step.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lora:ital,wght@0,400;0,600;1,400&family=Special+Elite&display=swap" rel="stylesheet">
 <style>
-:root,[data-theme]{--bg:#F5F0EB;--panel:#EDE7D9;--tx:#463C32;--tx-strong:#2C2621;--tx-soft:#7C7060;--acc:#C28A46;--acc-tx:#96682B;--grn:#5B6655;--line:#CFC6B4;--tape:rgba(194,138,70,.28);
+:root,[data-theme]{--bg:#F5F0EB;--panel:#EDE7D9;--tx:#463C32;--tx-strong:#2C2621;--tx-soft:#7C7060;--acc:#C28A46;--acc-tx:#96682B;--grn:#5B6655;--line:#CFC6B4;
 --serif:'Cormorant Garamond','Palatino Linotype',Georgia,serif;--typed:'Special Elite','Courier New',monospace;--body:'Lora','Palatino Linotype',Palatino,Georgia,serif}
 @media (prefers-color-scheme:dark){:root{--bg:#F5F0EB;--panel:#EDE7D9;--tx:#463C32;--tx-strong:#2C2621}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.65 var(--body)}
 body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-main{max-width:700px;margin:0 auto;padding:48px 22px 72px}
+main{max-width:680px;margin:0 auto;padding:44px 22px 64px}
 .eyebrow{font:13px var(--typed);letter-spacing:.08em;text-transform:uppercase;color:var(--acc-tx);display:flex;align-items:center;gap:10px}
 .eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
-h1{font:600 50px/1.06 var(--serif);color:var(--tx-strong);margin:14px 0 14px}
+h1{font:600 50px/1.06 var(--serif);color:var(--tx-strong);margin:14px 0 16px}
 h2{font:600 32px/1.15 var(--serif);color:var(--tx-strong);margin:0 0 12px}
 p{margin:0 0 14px}
-.lead{font-size:19px}
-.card{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:2px;padding:26px;margin:30px 0;box-shadow:inset 0 0 0 5px var(--panel),inset 0 0 0 6px var(--line),0 2px 6px rgba(44,38,33,.08)}
-.card.moss{border-top-color:var(--grn)}
-.btn{display:inline-block;background:var(--acc);color:#fff;font:15px var(--typed);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:15px 24px;border-radius:2px}
-.btn:hover{background:var(--acc-tx)}
-.price{font:600 44px/1 var(--serif);color:var(--tx-strong);margin:4px 0 6px}
-.small{font-size:14px;color:var(--tx-soft)}
-ul.marks{list-style:none;padding:0;margin:10px 0 0}
-ul.marks li{position:relative;padding-left:24px;margin-bottom:10px}
-ul.marks li::before{content:"\2726";position:absolute;left:0;top:0;color:var(--acc)}
-ol.steps{list-style:none;padding:0;margin:18px 0 0;counter-reset:s}
-ol.steps li{counter-increment:s;position:relative;padding-left:46px;margin-bottom:16px}
-ol.steps li::before{content:counter(s);position:absolute;left:0;top:-8px;font:600 34px var(--serif);color:var(--acc)}
-ol.steps strong,ul.marks strong{color:var(--tx-strong)}
 a{color:var(--acc-tx)}
-.rule{display:flex;align-items:center;gap:12px;margin:40px 0;color:var(--acc)}
-.rule::before,.rule::after{content:"";flex:1;height:1px;background:var(--line)}
-details{border-top:1px solid var(--line);padding:14px 0}
-details:last-of-type{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;font-weight:600;color:var(--tx-strong)}
-details p{margin:10px 0 0}
-footer{font:12px var(--typed);color:var(--tx-soft);letter-spacing:.06em;text-transform:uppercase;border-top:1px solid var(--line);padding-top:14px;margin-top:48px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-footer a{color:var(--tx-soft)}
-@media (max-width:560px){h1{font-size:40px}}
 
-.opts{display:grid;gap:18px;margin:26px 0}
-.opt{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:2px;padding:24px 26px;box-shadow:inset 0 0 0 5px var(--panel),inset 0 0 0 6px var(--line),0 2px 6px rgba(44,38,33,.08)}
-.opt.moss{border-top-color:var(--grn)}
-.opt .price{font-size:40px}
-.opt h3{font:600 26px/1.15 var(--serif);color:var(--tx-strong);margin:0 0 4px}
+.free{display:block;text-align:center;background:var(--grn);color:#fff;padding:16px 18px 14px;border-radius:2px;margin:0 0 18px}
+.free b{display:block;font:600 44px/1 var(--serif);letter-spacing:.03em;text-transform:uppercase}
+.free small{display:block;font:13px var(--typed);letter-spacing:.1em;text-transform:uppercase;margin-top:8px;opacity:.9}
 
-.sub{font:500 italic 26px/1.25 var(--serif);color:var(--grn);margin:-4px 0 22px}
-.facts{display:flex;flex-wrap:wrap;gap:8px 18px;font:13px var(--typed);letter-spacing:.06em;text-transform:uppercase;color:var(--tx-soft);margin:0 0 24px}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;font:13px var(--typed);letter-spacing:.06em;text-transform:uppercase;color:var(--tx-soft);margin:0 0 26px}
 .facts span::before{content:"\25C7  ";color:var(--acc)}
-.nine{display:grid;grid-template-columns:1fr;gap:0;margin:18px 0 0;border-top:1px solid var(--line)}
-.nine div{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
-.nine b{font:13px/1.5 var(--typed);letter-spacing:.04em;text-transform:uppercase;color:var(--acc-tx);font-weight:400}
-.addon{border-top-color:var(--grn)}
-.free{display:inline-block;font:600 22px/1 var(--serif);color:#fff;background:var(--grn);padding:8px 14px 9px;border-radius:2px;margin:0 0 18px;letter-spacing:.02em}
-@media (max-width:560px){.nine div{grid-template-columns:1fr;gap:2px}}
+
+.promise{font:500 italic 26px/1.35 var(--serif);color:var(--tx-strong);margin:0 0 24px}
+
+.signup{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:2px;padding:22px 24px;margin:0 0 34px;box-shadow:inset 0 0 0 5px var(--panel),inset 0 0 0 6px var(--line),0 2px 6px rgba(44,38,33,.08)}
+.signup label{display:block;font:13px var(--typed);letter-spacing:.06em;text-transform:uppercase;color:var(--acc-tx);margin:0 0 8px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row input{flex:1 1 240px;min-width:0;font:17px var(--body);color:var(--tx-strong);background:#FBF8F3;border:1px solid var(--line);border-radius:2px;padding:13px 14px}
+.row input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.btn{flex:0 0 auto;background:var(--acc);color:#fff;font:15px var(--typed);letter-spacing:.06em;text-transform:uppercase;border:0;border-radius:2px;padding:15px 24px;cursor:pointer}
+.btn:hover{background:var(--acc-tx)}
+.btn[disabled]{opacity:.6;cursor:wait}
+.note{font-size:14px;color:var(--tx-soft);margin:10px 0 0}
+.done{display:none;font:500 italic 22px/1.35 var(--serif);color:var(--grn);margin:0}
+.signup.is-done form{display:none}
+.signup.is-done .done{display:block}
+
+.mockup{margin:0 0 38px}
+.mockup img{display:block;width:100%;height:auto;border-radius:2px}
+.mockup .slot{display:none;align-items:center;justify-content:center;aspect-ratio:4/3;border:2px dashed var(--line);border-radius:2px;background:var(--panel);font:14px var(--typed);letter-spacing:.06em;text-transform:uppercase;color:var(--tx-soft);text-align:center;padding:20px}
+.mockup.empty img{display:none}
+.mockup.empty .slot{display:flex}
+
+.rule{display:flex;align-items:center;gap:12px;margin:0 0 34px;color:var(--acc)}
+.rule::before,.rule::after{content:"";flex:1;height:1px;background:var(--line)}
+section{margin:0 0 34px}
+ul.marks{list-style:none;padding:0;margin:10px 0 0}
+ul.marks li{position:relative;padding-left:24px;margin-bottom:12px}
+ul.marks li::before{content:"\2726";position:absolute;left:0;top:0;color:var(--acc)}
+ul.marks strong{color:var(--tx-strong)}
+
+footer{font:12px var(--typed);color:var(--tx-soft);letter-spacing:.06em;text-transform:uppercase;border-top:1px solid var(--line);padding-top:14px;margin-top:44px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+footer a{color:var(--tx-soft)}
+@media (max-width:560px){h1{font-size:40px}.free b{font-size:34px}.promise{font-size:23px}.btn{width:100%}}
 </style>
 </head>
 <body>
 <main>
-  <div class="eyebrow">&#10022; TheTypedTarot &middot; Live Workshop</div>
+  <div class="eyebrow">&#10022; TheTypedTarot</div>
   <h1>Find Your Enneagram Type</h1>
-  <p class="sub">Know the reason behind what you do.</p>
-  <div class="free">FREE &middot; this first time only</div>
+
+  <div class="free"><b>Free Live Workshop</b><small>This first one only</small></div>
   <div class="facts"><span>Saturday, January 23, 2027</span><span>10:00 am Central</span><span>90 minutes</span><span>Live on Google Meet</span></div>
 
-  <p class="lead">Taken a few Enneagram tests and gotten a few different answers?</p>
-  <p>Me too. I took Enneagram quiz after Enneagram quiz and kept getting different types. What finally helped me land on mine was working with an Enneagram coach. Now I get to do that for you, live, in one morning. We narrow your answers down to one Enneagram type, so you can start using it in your relationships, your decisions and the patterns you keep repeating.</p>
-  <a class="btn" href="https://preview.mailerlite.io/forms/2614267/206148517208524712/share" data-register="workshop-free">Save my free seat</a>
-  <p class="small" style="margin-top:12px">This first workshop is free, one time only. From February on, it is a paid workshop.</p>
+  <p class="promise">By the end of our morning together, you will have your working Enneagram type written down in your own handwriting, the core fear and core desire behind it, and one clear next step.</p>
 
-  <div class="rule">&#10022;</div>
-
-  <h2>What you leave with</h2>
-  <p>By the end of our morning together, you will have your working Enneagram type written down in your own handwriting, the core fear and core desire behind it, and one clear next step.</p>
-  <ul class="marks">
-    <li><strong>Go from a few different test results to one Enneagram type.</strong> We work through the same kind of questions I use in Discover: The Map + The Mirror. You answer them from your own life, so the type you land on comes from your own answers.</li>
-    <li><strong>Understand why you do what you do.</strong> Your core fear and core desire are what your type is organized around. Two people can make the same choice for different reasons. Your Enneagram type is the reason.</li>
-    <li><strong>Start using your type where it matters to you.</strong> In your relationships, in the decisions you keep going back and forth on, and in the patterns you keep repeating. If you are still between two types, I show you how we settle it together.</li>
-  </ul>
-
-  <div class="rule">&#10022;</div>
-
-  <h2>One choice, nine reasons</h2>
-  <p>Your <strong>core fear</strong> is the thing your type works hardest to avoid. Your <strong>core desire</strong> is the thing it is always reaching for. Together they are the reason under what you do.</p>
-  <p>Say you agree to host the holiday dinner again this year. Here is how that same yes can come from each of the nine Enneagram types.</p>
-  <div class="nine">
-    <div><b>Type 1 &middot; Reformer</b><span>It should be done right, and you trust yourself to do it right.</span></div>
-    <div><b>Type 2 &middot; Helper</b><span>Your family needs someone to do it, and being there for them matters to you.</span></div>
-    <div><b>Type 3 &middot; Achiever</b><span>A dinner that goes well is something you can be proud of.</span></div>
-    <div><b>Type 4 &middot; Individualist</b><span>You want the day to feel like yours, with your own touches on it.</span></div>
-    <div><b>Type 5 &middot; Investigator</b><span>At your own house, you know where to step away when you need a quiet minute.</span></div>
-    <div><b>Type 6 &middot; Loyalist</b><span>Knowing the plan feels steadier than wondering what you will walk into.</span></div>
-    <div><b>Type 7 &middot; Enthusiast</b><span>It is a reason to get everyone together and make the day fun.</span></div>
-    <div><b>Type 8 &middot; Challenger</b><span>You would rather run the day than sit through someone else&rsquo;s plan.</span></div>
-    <div><b>Type 9 &middot; Peacemaker</b><span>Saying yes keeps everyone comfortable and the day calm.</span></div>
+  <!-- Sign-up box 1 (top). Feeds MailerLite form "Workshop Jan 23 - Find Your Enneagram Type", group "Workshop Jan 23". -->
+  <div class="signup" id="save-my-seat">
+    <form class="ml-signup" action="https://assets.mailerlite.com/jsonp/2614267/forms/206148517208524712/subscribe" method="post" target="ml-frame">
+      <label for="email-top">Your email</label>
+      <div class="row">
+        <input id="email-top" type="email" name="fields[email]" placeholder="you@example.com" autocomplete="email" required>
+        <input type="hidden" name="ml-submit" value="1">
+        <input type="hidden" name="anticipated" value="1">
+        <button class="btn" type="submit">Save My Seat</button>
+      </div>
+      <p class="note">Free. Saturday, January 23 at 10:00 am Central.</p>
+    </form>
+    <p class="done" role="status">Your seat is saved. Watch your inbox for your workshop details.</p>
   </div>
-  <p style="margin-top:16px">Same yes, nine reasons. In the workshop, you find yours.</p>
+
+  <!-- Mockup image: save it as /workshop/mockup.jpg. Until it's there, a placeholder box shows. -->
+  <figure class="mockup" id="mockup">
+    <img src="/workshop/mockup.jpg" alt="Find Your Enneagram Type workshop and workbook" onerror="this.parentNode.classList.add('empty')">
+    <div class="slot">[Workshop mockup image]</div>
+  </figure>
 
   <div class="rule">&#10022;</div>
 
-  <h2>How the morning works</h2>
-  <p>The workshop follows the first part of The Pattern Beneath Method, the way I work with every client: before you can see a pattern, you need to know your type.</p>
-  <ol class="steps">
-    <li><strong>The nine types, in plain language.</strong> What the Enneagram is, the three centers (head, heart and gut), and a short description of each type so you can start to see yourself.</li>
-    <li><strong>Your core fear and core desire.</strong> We work through the prompts in your workbook together. I give examples from all nine types as we go, so you never have to guess what a question means.</li>
-    <li><strong>Your working type.</strong> You write it down. If two types still feel close, you write both, and I show you how to tell them apart.</li>
-    <li><strong>Your next step.</strong> What to do with your type this week, and a workshop-only offer for working with me 1:1.</li>
-  </ol>
-
-  <div class="rule">&#10022;</div>
-
-  <h2>This is for you if</h2>
-  <ul class="marks">
-    <li>You have taken a few Enneagram quizzes and gotten a few different types.</li>
-    <li>You have read your type&rsquo;s description and still have more questions than answers.</li>
-    <li>You are brand new to the Enneagram and want someone to walk you through it.</li>
-    <li>You would like to land on your type with someone beside you instead of on your own.</li>
-  </ul>
-
-  <div class="rule">&#10022;</div>
-
-  <h2>Your bonuses</h2>
-  <div class="card">
-    <ul class="marks" style="margin:0">
-      <li><strong>Find Your Enneagram Type: Workbook.</strong> The PDF we work from during the workshop, yours to keep. Fill it in on paper or on screen.</li>
-      <li><strong>The replay.</strong> Everyone who registers gets the recording by email, so you can watch again or catch up if you miss the live session.</li>
-      <li><strong>A workshop-only offer.</strong> $15 off Develop: Where the Map Ends (if you landed on your type) or Discover: The Map + The Mirror (if you are still between two), plus my written feedback on your workbook, free. Open until Monday, January 25 at noon Central. Already bought the feedback? Book in that window and I refund your $15.</li>
-      <li><strong>An invitation to my free community.</strong> Join the TheTypedTarot community on Skool, where I post three times a week about the Enneagram and your pattern.</li>
+  <section>
+    <h2>What you leave with</h2>
+    <ul class="marks">
+      <li><strong>Go from a few different test results to one Enneagram type.</strong> We work through the same kind of questions I use in Discover: The Map + The Mirror. You answer them from your own life, so the type you land on comes from your own answers.</li>
+      <li><strong>Understand why you do what you do.</strong> Your core fear and core desire are what your type is organized around. Two people can make the same choice for different reasons. Your Enneagram type is the reason.</li>
+      <li><strong>Start using your type where it matters to you.</strong> In your relationships, in the decisions you keep going back and forth on, and in the patterns you keep repeating. If you are still between two types, I show you how we settle it together.</li>
     </ul>
-  </div>
+  </section>
 
   <div class="rule">&#10022;</div>
 
-  <h2>Save your seat</h2>
-  <div class="opts">
-    <div class="opt">
-      <h3>The workshop</h3>
-      <div class="price">Free</div>
-      <p>The live workshop, the workbook, and every bonus above. Free this first time only.</p>
-      <a class="btn" href="https://preview.mailerlite.io/forms/2614267/206148517208524712/share" data-register="workshop-free">Save my free seat</a>
-    </div>
-    <div class="opt moss addon">
-      <h3>Add my written feedback</h3>
-      <div class="price">$15</div>
-      <p>My eyes on your answers. After the workshop, email me your finished workbook. Within two business days, I reply in writing with where your answers point and the one question I would still want to ask you.</p>
-      <p class="small">Send your workbook back by January 30, 2027.</p>
-      <a class="btn" href="https://buy.stripe.com/fZu28rgqq1U01PVdh1fYY04" data-stripe="workshop-feedback-15">Add my feedback for $15</a>
-    </div>
-  </div>
+  <section>
+    <h2>This is for you if</h2>
+    <ul class="marks">
+      <li>You have taken a few Enneagram quizzes and gotten a few different types.</li>
+      <li>You have read your type&rsquo;s description and still have more questions than answers.</li>
+      <li>You are brand new to the Enneagram and want someone to walk you through it.</li>
+      <li>You would like to land on your type with someone beside you instead of on your own.</li>
+    </ul>
+  </section>
 
   <div class="rule">&#10022;</div>
 
-  <h2>Who is leading the workshop</h2>
-  <p>I&rsquo;m Lisa, a certified Enneagram coach through The Enneagram University and a certified Tarot reader. I founded TheTypedTarot to help women see the patterns they keep repeating, using The Pattern Beneath Method. Knowing your Enneagram type is where that work starts.</p>
-
-  <h2 style="margin-top:34px">Questions</h2>
-  <details><summary>Do I need to know anything about the Enneagram?</summary><p>No. I start from the beginning and explain every term as we use it.</p></details>
-  <details><summary>Is this a quiz?</summary><p>No. You answer questions about your own life, live with me, and the answers point to your type.</p></details>
-  <details><summary>What if I am still between two types at the end?</summary><p>That happens, and it is a good place to be. You leave with the two narrowed down. Discover: The Map + The Mirror is the 1:1 session where we settle it, and the workshop-only offer applies to it.</p></details>
-  <details><summary>Is there Tarot in the workshop?</summary><p>This workshop is all Enneagram. I bring the Tarot cards into my 1:1 sessions, where I read them against your type.</p></details>
-  <details><summary>Do I need to print the workbook?</summary><p>No. Print it or fill it in on screen. Have a pen nearby either way.</p></details>
-  <details><summary>Why is it free?</summary><p>This is the first time I am running this workshop, so this one is free. From February on, it is a paid workshop.</p></details>
-  <details><summary>Is there a replay?</summary><p>Yes. Everyone who registers gets the replay by email. Come live if you can, so you can ask your questions while we work.</p></details>
-  <details><summary>Can I get a refund on the feedback add-on?</summary><p>Yes. You can have a full refund any time before I start your feedback. Email me to ask. Once I have started your feedback, it cannot be refunded. If you book a session with the workshop-only offer by Monday, January 25 at noon Central, I refund your $15 either way, since the feedback comes free with that offer.</p></details>
-  <details><summary>Questions?</summary><p>Email me at lisa@thetypedtarot.com.</p></details>
+  <!-- Sign-up box 2 (bottom). Same MailerLite form and group as the top box. -->
+  <h2>Save your free seat</h2>
+  <div class="signup">
+    <form class="ml-signup" action="https://assets.mailerlite.com/jsonp/2614267/forms/206148517208524712/subscribe" method="post" target="ml-frame">
+      <label for="email-bottom">Your email</label>
+      <div class="row">
+        <input id="email-bottom" type="email" name="fields[email]" placeholder="you@example.com" autocomplete="email" required>
+        <input type="hidden" name="ml-submit" value="1">
+        <input type="hidden" name="anticipated" value="1">
+        <button class="btn" type="submit">Save My Seat</button>
+      </div>
+      <p class="note">Free Live Workshop. Saturday, January 23, 2027 at 10:00 am Central, live on Google Meet.</p>
+    </form>
+    <p class="done" role="status">Your seat is saved. Watch your inbox for your workshop details.</p>
+  </div>
 
   <footer><span><a href="https://www.thetypedtarot.com/">TheTypedTarot</a></span><span>Where personality meets pattern</span><span><a href="/policies/">Policies</a></span></footer>
 </main>
+
+<!-- Both forms post here, so nobody leaves the page. -->
+<iframe name="ml-frame" title="Sign-up" style="display:none"></iframe>
+<script>
+document.querySelectorAll('.ml-signup').forEach(function (form) {
+  form.addEventListener('submit', function () {
+    var box = form.parentNode;
+    form.querySelector('.btn').disabled = true;
+    document.querySelector('iframe[name="ml-frame"]').addEventListener('load', function () {
+      box.classList.add('is-done');
+    }, { once: true });
+  });
+});
+</script>
 </body>
 </html>
