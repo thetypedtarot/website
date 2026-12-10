@@ -16,128 +16,142 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.65 var(--body)}
 body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-main{max-width:680px;margin:0 auto;padding:44px 22px 64px}
-.eyebrow{font:13px var(--typed);letter-spacing:.08em;text-transform:uppercase;color:var(--acc-tx);display:flex;align-items:center;gap:10px}
+main{max-width:1060px;margin:0 auto;padding:22px 24px 28px}
+.eyebrow{font:12px var(--typed);letter-spacing:.08em;text-transform:uppercase;color:var(--acc-tx);display:flex;align-items:center;gap:10px}
 .eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
-h1{font:600 50px/1.06 var(--serif);color:var(--tx-strong);margin:14px 0 16px}
-h2{font:600 32px/1.15 var(--serif);color:var(--tx-strong);margin:0 0 12px}
-p{margin:0 0 14px}
+h1{font:600 44px/1.02 var(--serif);color:var(--tx-strong);margin:10px 0 10px}
+h2{font:600 26px/1.1 var(--serif);color:var(--tx-strong);margin:0 0 6px}
+p{margin:0 0 10px}
 a{color:var(--acc-tx)}
 
-.free{display:block;text-align:center;background:var(--grn);color:#fff;padding:16px 18px 14px;border-radius:2px;margin:0 0 18px}
-.free b{display:block;font:600 44px/1 var(--serif);letter-spacing:.03em;text-transform:uppercase}
-.free small{display:block;font:13px var(--typed);letter-spacing:.1em;text-transform:uppercase;margin-top:8px;opacity:.9}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;grid-template-areas:"hero art" "leave who" "foot foot";column-gap:40px}
+.hero{grid-area:hero}
+.mockup{grid-area:art;align-self:center;justify-self:center;width:240px;margin:0}
+.leave{grid-area:leave;margin-top:16px}
+.who{grid-area:who;margin-top:16px}
+.leave,.who{border-top:1px solid var(--line);padding-top:14px}
+.foot{grid-area:foot}
 
-.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;font:13px var(--typed);letter-spacing:.06em;text-transform:uppercase;color:var(--tx-soft);margin:0 0 26px}
+.free{display:block;text-align:center;background:var(--grn);color:#fff;padding:10px 16px 9px;border-radius:2px;margin:0 0 10px}
+.free b{display:block;font:600 36px/1 var(--serif);letter-spacing:.03em;text-transform:uppercase}
+.free small{display:block;font:12px var(--typed);letter-spacing:.1em;text-transform:uppercase;margin-top:5px;opacity:.9}
+
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px;font:12px var(--typed);letter-spacing:.06em;text-transform:uppercase;color:var(--tx-soft);margin:0 0 12px}
 .facts span::before{content:"\25C7  ";color:var(--acc)}
 
-.promise{font:500 italic 26px/1.35 var(--serif);color:var(--tx-strong);margin:0 0 24px}
+.promise{font:500 italic 21px/1.3 var(--serif);color:var(--tx-strong);margin:0 0 14px}
 
-.signup{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:2px;padding:22px 24px;margin:0 0 34px;box-shadow:inset 0 0 0 5px var(--panel),inset 0 0 0 6px var(--line),0 2px 6px rgba(44,38,33,.08)}
-.signup label{display:block;font:13px var(--typed);letter-spacing:.06em;text-transform:uppercase;color:var(--acc-tx);margin:0 0 8px}
+.signup{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:2px;padding:14px 16px;box-shadow:inset 0 0 0 4px var(--panel),inset 0 0 0 5px var(--line),0 2px 6px rgba(44,38,33,.08)}
+.signup label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .row{display:flex;gap:10px;flex-wrap:wrap}
-.row input{flex:1 1 240px;min-width:0;font:17px var(--body);color:var(--tx-strong);background:#FBF8F3;border:1px solid var(--line);border-radius:2px;padding:13px 14px}
+.row input{flex:1 1 220px;min-width:0;font:16px var(--body);color:var(--tx-strong);background:#FBF8F3;border:1px solid var(--line);border-radius:2px;padding:11px 13px}
 .row input:focus{outline:2px solid var(--acc);outline-offset:1px}
-.btn{flex:0 0 auto;background:var(--acc);color:#fff;font:15px var(--typed);letter-spacing:.06em;text-transform:uppercase;border:0;border-radius:2px;padding:15px 24px;cursor:pointer}
+.btn{flex:0 0 auto;background:var(--acc);color:#fff;font:15px var(--typed);letter-spacing:.06em;text-transform:uppercase;border:0;border-radius:2px;padding:12px 22px;cursor:pointer}
 .btn:hover{background:var(--acc-tx)}
 .btn[disabled]{opacity:.6;cursor:wait}
-.note{font-size:14px;color:var(--tx-soft);margin:10px 0 0}
-.done{display:none;font:500 italic 22px/1.35 var(--serif);color:var(--grn);margin:0}
+.note{font-size:13px;color:var(--tx-soft);margin:7px 0 0}
+.done{display:none;font:500 italic 20px/1.35 var(--serif);color:var(--grn);margin:0}
 .signup.is-done form{display:none}
 .signup.is-done .done{display:block}
 
-.mockup{margin:0 0 38px}
 .mockup img{display:block;width:100%;height:auto;border-radius:2px}
-.mockup .slot{display:none;align-items:center;justify-content:center;aspect-ratio:4/3;border:2px dashed var(--line);border-radius:2px;background:var(--panel);font:14px var(--typed);letter-spacing:.06em;text-transform:uppercase;color:var(--tx-soft);text-align:center;padding:20px}
+.mockup .slot{display:none;align-items:center;justify-content:center;aspect-ratio:1/1;border:2px dashed var(--line);border-radius:2px;background:var(--panel);font:13px var(--typed);letter-spacing:.06em;text-transform:uppercase;color:var(--tx-soft);text-align:center;padding:16px}
 .mockup.empty img{display:none}
 .mockup.empty .slot{display:flex}
 
-.rule{display:flex;align-items:center;gap:12px;margin:0 0 34px;color:var(--acc)}
-.rule::before,.rule::after{content:"";flex:1;height:1px;background:var(--line)}
-section{margin:0 0 34px}
-ul.marks{list-style:none;padding:0;margin:10px 0 0}
-ul.marks li{position:relative;padding-left:24px;margin-bottom:12px}
+ul.marks{list-style:none;padding:0;margin:6px 0 0;font-size:15px;line-height:1.5}
+ul.marks li{position:relative;padding-left:20px;margin-bottom:7px}
 ul.marks li::before{content:"\2726";position:absolute;left:0;top:0;color:var(--acc)}
 ul.marks strong{color:var(--tx-strong)}
 
-footer{font:12px var(--typed);color:var(--tx-soft);letter-spacing:.06em;text-transform:uppercase;border-top:1px solid var(--line);padding-top:14px;margin-top:44px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.foot .signup{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:14px}
+.foot .signup h2{margin:0;font-size:24px;flex:0 0 auto}
+.foot .signup form{flex:1 1 380px}
+.foot .signup .note{display:none}
+
+footer{font:11px var(--typed);color:var(--tx-soft);letter-spacing:.06em;text-transform:uppercase;border-top:1px solid var(--line);padding-top:10px;margin-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 footer a{color:var(--tx-soft)}
-@media (max-width:560px){h1{font-size:40px}.free b{font-size:34px}.promise{font-size:23px}.btn{width:100%}}
+
+@media (max-width:820px){
+  main{padding:18px 18px 28px}
+  .grid{grid-template-columns:1fr;grid-template-areas:"hero" "leave" "who" "art" "foot"}
+  .who{margin-top:4px}
+  .mockup{width:200px;margin:18px auto 0}
+  h1{font-size:38px}
+  .free b{font-size:28px}
+  .promise{font-size:20px}
+  .btn{width:100%}
+}
 </style>
 </head>
 <body>
 <main>
   <div class="eyebrow">&#10022; TheTypedTarot</div>
-  <h1>Find Your Enneagram Type</h1>
+  <div class="grid">
+    <div class="hero">
+      <h1>Find Your Enneagram Type</h1>
+      <div class="free"><b>Free Live Workshop</b><small>This first one only</small></div>
+      <div class="facts"><span>Saturday, January 23, 2027</span><span>10:00 am Central</span><span>90 minutes</span><span>Live on Google Meet</span></div>
+      <p class="promise">By the end of our morning together, you will have your working Enneagram type written down in your own handwriting, the core fear and core desire behind it, and one clear next step.</p>
 
-  <div class="free"><b>Free Live Workshop</b><small>This first one only</small></div>
-  <div class="facts"><span>Saturday, January 23, 2027</span><span>10:00 am Central</span><span>90 minutes</span><span>Live on Google Meet</span></div>
-
-  <p class="promise">By the end of our morning together, you will have your working Enneagram type written down in your own handwriting, the core fear and core desire behind it, and one clear next step.</p>
-
-  <!-- Sign-up box 1 (top). Feeds MailerLite form "Workshop Jan 23 - Find Your Enneagram Type", group "Workshop Jan 23". -->
-  <div class="signup" id="save-my-seat">
-    <form class="ml-signup" action="https://assets.mailerlite.com/jsonp/2614267/forms/206148517208524712/subscribe" method="post" target="ml-frame">
-      <label for="email-top">Your email</label>
-      <div class="row">
-        <input id="email-top" type="email" name="fields[email]" placeholder="you@example.com" autocomplete="email" required>
-        <input type="hidden" name="ml-submit" value="1">
-        <input type="hidden" name="anticipated" value="1">
-        <button class="btn" type="submit">Save My Seat</button>
+      <!-- Sign-up box 1 (top). Feeds MailerLite form "Workshop Jan 23 - Find Your Enneagram Type", group "Workshop Jan 23". -->
+      <div class="signup" id="save-my-seat">
+        <form class="ml-signup" action="https://assets.mailerlite.com/jsonp/2614267/forms/206148517208524712/subscribe" method="post" target="ml-frame">
+          <label for="email-top">Your email</label>
+          <div class="row">
+            <input id="email-top" type="email" name="fields[email]" placeholder="Your email" autocomplete="email" required>
+            <input type="hidden" name="ml-submit" value="1">
+            <input type="hidden" name="anticipated" value="1">
+            <button class="btn" type="submit">Save My Seat</button>
+          </div>
+          <p class="note">Free. Your Google Meet link and workbook come straight to your inbox.</p>
+        </form>
+        <p class="done" role="status">Your seat is saved. Watch your inbox for your workshop details.</p>
       </div>
-      <p class="note">Free. Saturday, January 23 at 10:00 am Central.</p>
-    </form>
-    <p class="done" role="status">Your seat is saved. Watch your inbox for your workshop details.</p>
-  </div>
+    </div>
 
-  <!-- Mockup image: save it as /workshop/mockup.jpg. Until it's there, a placeholder box shows. -->
-  <figure class="mockup" id="mockup">
-    <img src="/workshop/mockup.jpg" alt="Find Your Enneagram Type workshop and workbook" onerror="this.parentNode.classList.add('empty')">
-    <div class="slot">[Workshop mockup image]</div>
-  </figure>
+    <!-- Mockup image: save it as /workshop/mockup.jpg (square). Until it's there, a placeholder box shows. -->
+    <figure class="mockup" id="mockup">
+      <img src="/workshop/mockup.jpg" alt="Find Your Enneagram Type free live workshop" width="240" height="240" onerror="this.parentNode.classList.add('empty')">
+      <div class="slot">[Workshop mockup image]</div>
+    </figure>
 
-  <div class="rule">&#10022;</div>
+    <section class="leave">
+        <h2>What you leave with</h2>
+        <ul class="marks">
+          <li><strong>Go from a few different test results to one Enneagram type.</strong> We work through the same kind of questions I use in Discover: The Map + The Mirror. You answer them from your own life, so the type you land on comes from your own answers.</li>
+          <li><strong>Understand why you do what you do.</strong> Your core fear and core desire are what your type is organized around. Two people can make the same choice for different reasons. Your Enneagram type is the reason.</li>
+          <li><strong>Start using your type where it matters to you.</strong> In your relationships, in the decisions you keep going back and forth on, and in the patterns you keep repeating. If you are still between two types, I show you how we settle it together.</li>
+        </ul>
+    </section>
+    <section class="who">
+        <h2>This is for you if</h2>
+        <ul class="marks">
+          <li>You have taken a few Enneagram quizzes and gotten a few different types.</li>
+          <li>You have read your type&rsquo;s description and still have more questions than answers.</li>
+          <li>You are brand new to the Enneagram and want someone to walk you through it.</li>
+          <li>You would like to land on your type with someone beside you instead of on your own.</li>
+        </ul>
+    </section>
 
-  <section>
-    <h2>What you leave with</h2>
-    <ul class="marks">
-      <li><strong>Go from a few different test results to one Enneagram type.</strong> We work through the same kind of questions I use in Discover: The Map + The Mirror. You answer them from your own life, so the type you land on comes from your own answers.</li>
-      <li><strong>Understand why you do what you do.</strong> Your core fear and core desire are what your type is organized around. Two people can make the same choice for different reasons. Your Enneagram type is the reason.</li>
-      <li><strong>Start using your type where it matters to you.</strong> In your relationships, in the decisions you keep going back and forth on, and in the patterns you keep repeating. If you are still between two types, I show you how we settle it together.</li>
-    </ul>
-  </section>
-
-  <div class="rule">&#10022;</div>
-
-  <section>
-    <h2>This is for you if</h2>
-    <ul class="marks">
-      <li>You have taken a few Enneagram quizzes and gotten a few different types.</li>
-      <li>You have read your type&rsquo;s description and still have more questions than answers.</li>
-      <li>You are brand new to the Enneagram and want someone to walk you through it.</li>
-      <li>You would like to land on your type with someone beside you instead of on your own.</li>
-    </ul>
-  </section>
-
-  <div class="rule">&#10022;</div>
-
-  <!-- Sign-up box 2 (bottom). Same MailerLite form and group as the top box. -->
-  <h2>Save your free seat</h2>
-  <div class="signup">
-    <form class="ml-signup" action="https://assets.mailerlite.com/jsonp/2614267/forms/206148517208524712/subscribe" method="post" target="ml-frame">
-      <label for="email-bottom">Your email</label>
-      <div class="row">
-        <input id="email-bottom" type="email" name="fields[email]" placeholder="you@example.com" autocomplete="email" required>
-        <input type="hidden" name="ml-submit" value="1">
-        <input type="hidden" name="anticipated" value="1">
-        <button class="btn" type="submit">Save My Seat</button>
+    <div class="foot">
+      <!-- Sign-up box 2 (bottom). Same MailerLite form and group as the top box. -->
+      <div class="signup">
+        <h2>Save your free seat</h2>
+        <form class="ml-signup" action="https://assets.mailerlite.com/jsonp/2614267/forms/206148517208524712/subscribe" method="post" target="ml-frame">
+          <label for="email-bottom">Your email</label>
+          <div class="row">
+            <input id="email-bottom" type="email" name="fields[email]" placeholder="Your email" autocomplete="email" required>
+            <input type="hidden" name="ml-submit" value="1">
+            <input type="hidden" name="anticipated" value="1">
+            <button class="btn" type="submit">Save My Seat</button>
+          </div>
+        </form>
+        <p class="done" role="status">Your seat is saved. Watch your inbox for your workshop details.</p>
       </div>
-      <p class="note">Free Live Workshop. Saturday, January 23, 2027 at 10:00 am Central, live on Google Meet.</p>
-    </form>
-    <p class="done" role="status">Your seat is saved. Watch your inbox for your workshop details.</p>
+      <footer><span><a href="https://www.thetypedtarot.com/">TheTypedTarot</a></span><span>Where personality meets pattern</span><span><a href="/policies/">Policies</a></span></footer>
+    </div>
   </div>
-
-  <footer><span><a href="https://www.thetypedtarot.com/">TheTypedTarot</a></span><span>Where personality meets pattern</span><span><a href="/policies/">Policies</a></span></footer>
 </main>
 
 <!-- Both forms post here, so nobody leaves the page. -->
