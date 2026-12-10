@@ -45,6 +45,7 @@ a{color:var(--acc-tx)}
 .signup label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .row{display:flex;gap:10px;flex-wrap:wrap}
 .row input{flex:1 1 220px;min-width:0;font:16px var(--body);color:var(--tx-strong);background:#FBF8F3;border:1px solid var(--line);border-radius:2px;padding:11px 13px}
+.row input.fname{flex:1 1 130px}
 .row input:focus{outline:2px solid var(--acc);outline-offset:1px}
 .btn{flex:0 0 auto;background:var(--acc);color:#fff;font:15px var(--typed);letter-spacing:.06em;text-transform:uppercase;border:0;border-radius:2px;padding:12px 22px;cursor:pointer}
 .btn:hover{background:var(--acc-tx)}
@@ -99,6 +100,7 @@ footer a{color:var(--tx-soft)}
         <form class="ml-signup" action="https://assets.mailerlite.com/jsonp/2614267/forms/206148517208524712/subscribe" method="post">
           <label for="email-top">Your email</label>
           <div class="row">
+            <label for="name-top">First name</label><input id="name-top" class="fname" type="text" name="fields[name]" placeholder="First name" autocomplete="given-name" required>
             <input id="email-top" type="email" name="fields[email]" placeholder="Your email" autocomplete="email" required>
             <input type="hidden" name="ml-submit" value="1">
             <input type="hidden" name="anticipated" value="1">
@@ -141,6 +143,7 @@ footer a{color:var(--tx-soft)}
         <form class="ml-signup" action="https://assets.mailerlite.com/jsonp/2614267/forms/206148517208524712/subscribe" method="post">
           <label for="email-bottom">Your email</label>
           <div class="row">
+            <label for="name-bottom">First name</label><input id="name-bottom" class="fname" type="text" name="fields[name]" placeholder="First name" autocomplete="given-name" required>
             <input id="email-bottom" type="email" name="fields[email]" placeholder="Your email" autocomplete="email" required>
             <input type="hidden" name="ml-submit" value="1">
             <input type="hidden" name="anticipated" value="1">
