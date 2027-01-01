@@ -26,17 +26,11 @@ src="https://www.facebook.com/tr?id=1641299790569887&ev=PageView&noscript=1"/></
 <!--
   ===================================================================
   WHERE YOUR LINKS LIVE (search this file for the bracketed word)
-    [WORKSHOP]                        the big amber button at the top
-    [2027 READING + WORKBOOK BUNDLE]  the first card under it
-    [2027 READING] [WORKBOOK]         the next two cards
-    [COMMUNITY]  the free Skool community card, under the workbook
-    [GUIDE]      the free Stuck Between Two Types? guide card, under the community
-    [WEBSITE]    the website card
-    [SUBSTACK]   the Substack card, under the website
-    [INSTAGRAM]  left square
-    [TIKTOK]     right square
-    [VENMO]      left payment button
-    [PAYPAL]     right payment button, plus the QR code under it
+    [WORKSHOP]   the big amber button at the top
+    Work with me:    [SESSIONS] [2027 READING] [WORKBOOK]
+    Free resources:  [GUIDE] [COMMUNITY] [SUBSTACK]
+    Find me online:  [WEBSITE] [INSTAGRAM] [TIKTOK]
+    Pay here:        [VENMO] [PAYPAL], plus the QR code under them
     [PHOTO]      your photo, built into this file
   ===================================================================
 -->
@@ -176,6 +170,10 @@ h1{
 .lead:hover{transform:rotate(-.6deg) translate(-1px,-1px); box-shadow:inset 0 0 0 4px var(--acc), inset 0 0 0 5px rgba(38,32,26,.28), 4px 4px 0 var(--shadow)}
 .lead:active{transform:rotate(-.6deg) translate(1px,1px); box-shadow:inset 0 0 0 4px var(--acc), inset 0 0 0 5px rgba(38,32,26,.28), 1px 1px 0 var(--shadow)}
 
+/* section headings */
+.sec{display:flex; align-items:center; gap:12px; margin:16px 0 2px; font-family:var(--typed); font-weight:400; font-size:.82rem; letter-spacing:.14em; text-transform:uppercase; color:var(--grn)}
+.sec::after{content:""; flex:1; height:1px; background:var(--line-strong)}
+
 .card{
   background:var(--panel); border:1px solid var(--line); border-top:3px solid var(--gold);
   box-shadow:2px 4px 12px var(--shadow); padding:10px 18px 9px; min-height:58px;
@@ -302,25 +300,27 @@ footer > span a{color:inherit}
       <span class="txt">
         <span class="kick">Free &middot; one time only &middot; Sat, Jan 23</span>
         <span class="ttl">Find Your Enneagram Type: Live Workshop</span>
-        <span class="sub">Taken a few Enneagram tests and gotten a few different answers? Spend one morning with me and land on your working Enneagram type.</span>
+        <span class="sub">Spend one morning with me and land on your working Enneagram type.</span>
       </span>
       <svg class="arrow" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7.4 C8 6.6 15 7.2 24 7"/><path d="M18.5 1.8 L24.2 7 L18.6 12.3"/></svg>
     </a>
-    <!-- [2027 READING + WORKBOOK BUNDLE] -->
-    <a class="card" href="https://buy.stripe.com/fZu9ATb66cyEdyDa4PfYY03">
+
+    <h2 class="sec">Work with me</h2>
+    <!-- [SESSIONS] -->
+    <a class="card" href="https://www.thetypedtarot.com/#/sessions">
       <span class="txt">
-        <span class="kick">Bundle &middot; $65 &middot; open until Jan 22</span>
-        <span class="ttl">Your 2027 Reading + Find Your Enneagram Type: Workbook</span>
-        <span class="sub">Not sure of your type yet? I name your working type first, then read your cards. Discover: The Map + The Mirror is included free when you order before Jan 23 and book by Jan 31.</span>
+        <span class="kick">From $45 &middot; live on Google Meet</span>
+        <span class="ttl">Book a Session with Me</span>
+        <span class="sub">Find your type, or go deeper with it.</span>
       </span>
       <svg class="arrow" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7.4 C8 6.6 15 7.2 24 7"/><path d="M18.5 1.8 L24.2 7 L18.6 12.3"/></svg>
     </a>
     <!-- [2027 READING] -->
     <a class="card" href="https://www.thetypedtarot.com/2027-reading/">
       <span class="txt">
-        <span class="kick">From $50 &middot; 25 readings</span>
+        <span class="kick">From $50 &middot; open until Jan 22</span>
         <span class="ttl">Your 2027 Reading by Enneagram Type</span>
-        <span class="sub">A written year-ahead reading, with one card for every month.</span>
+        <span class="sub">$65 with the workbook, and a Discover session is free when you book by Jan 31.</span>
       </span>
       <svg class="arrow" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7.4 C8 6.6 15 7.2 24 7"/><path d="M18.5 1.8 L24.2 7 L18.6 12.3"/></svg>
     </a>
@@ -329,49 +329,46 @@ footer > span a{color:inherit}
       <span class="txt">
         <span class="kick">$35 &middot; written feedback included</span>
         <span class="ttl">Find Your Enneagram Type: Workbook</span>
-        <span class="sub">Fill it out on your own time. I write back with your working type.</span>
+        <span class="sub">I write back with your working type.</span>
+      </span>
+      <svg class="arrow" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7.4 C8 6.6 15 7.2 24 7"/><path d="M18.5 1.8 L24.2 7 L18.6 12.3"/></svg>
+    </a>
+
+    <h2 class="sec">Free resources</h2>
+    <!-- [GUIDE] -->
+    <a class="card" href="https://www.thetypedtarot.com/guide/">
+      <span class="txt">
+        <span class="kick">Guide &middot; PDF</span>
+        <span class="ttl">Stuck Between Two Types?</span>
+        <span class="sub">One question to tell each pair apart.</span>
       </span>
       <svg class="arrow" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7.4 C8 6.6 15 7.2 24 7"/><path d="M18.5 1.8 L24.2 7 L18.6 12.3"/></svg>
     </a>
     <!-- [COMMUNITY] -->
     <a class="card" href="https://www.skool.com/the-typedtarot-2608/about">
       <span class="txt">
-        <span class="kick">Free &middot; Community on Skool</span>
+        <span class="kick">Community on Skool</span>
         <span class="ttl">Join My Free Community</span>
-        <span class="sub">Narrow down your Enneagram type, meet all nine, and see how I use Tarot.</span>
-      </span>
-      <svg class="arrow" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7.4 C8 6.6 15 7.2 24 7"/><path d="M18.5 1.8 L24.2 7 L18.6 12.3"/></svg>
-    </a>
-    <!-- [GUIDE] -->
-    <a class="card" href="https://www.thetypedtarot.com/guide/">
-      <span class="txt">
-        <span class="kick">Free guide &middot; PDF</span>
-        <span class="ttl">Stuck Between Two Types?</span>
-        <span class="sub">Seven pairs of Enneagram types people confuse most, with one plain question to tell each pair apart.</span>
-      </span>
-      <svg class="arrow" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7.4 C8 6.6 15 7.2 24 7"/><path d="M18.5 1.8 L24.2 7 L18.6 12.3"/></svg>
-    </a>
-
-
-    <!-- [WEBSITE] -->
-    <a class="card" href="https://www.thetypedtarot.com/">
-      <span class="txt">
-        <span class="kick">thetypedtarot.com</span>
-        <span class="ttl">Visit my website</span>
+        <span class="sub">Meet all nine Enneagram types.</span>
       </span>
       <svg class="arrow" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7.4 C8 6.6 15 7.2 24 7"/><path d="M18.5 1.8 L24.2 7 L18.6 12.3"/></svg>
     </a>
     <!-- [SUBSTACK] -->
     <a class="card" href="https://substack.com/@thetypedtarot">
       <span class="txt">
-        <span class="kick">Free &middot; Substack</span>
-        <span class="ttl">Read me on Substack</span>
-        <span class="sub">A weekly post on the patterns we repeat, plus Notes in between.</span>
+        <span class="kick">Substack</span>
+        <span class="ttl">Read Me on Substack</span>
+        <span class="sub">A weekly post on the patterns we repeat.</span>
       </span>
       <svg class="arrow" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7.4 C8 6.6 15 7.2 24 7"/><path d="M18.5 1.8 L24.2 7 L18.6 12.3"/></svg>
     </a>
 
-
+    <h2 class="sec">Find me online</h2>
+    <!-- [WEBSITE] -->
+    <a class="tile" href="https://www.thetypedtarot.com/">
+      <span class="txt"><span class="ttl">Visit my website</span><span class="kick">thetypedtarot.com</span></span>
+      <svg class="arrow" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7.4 C8 6.6 15 7.2 24 7"/><path d="M18.5 1.8 L24.2 7 L18.6 12.3"/></svg>
+    </a>
     <div class="pair">
       <!-- [INSTAGRAM] -->
       <a class="tile" href="https://www.instagram.com/thetypedtarot/">
@@ -385,6 +382,7 @@ footer > span a{color:inherit}
       </a>
     </div>
 
+    <h2 class="sec">Already a client? Pay here</h2>
     <div class="pair">
       <!-- [VENMO] -->
       <a class="stub" href="https://venmo.com/u/Lisawojczak">
